@@ -1,0 +1,9 @@
+{
+    "name": "payment-management",
+    "private": true,
+    "workspaces": [
+      "frontend",
+      "backend"
+    ]
+  }
+  
